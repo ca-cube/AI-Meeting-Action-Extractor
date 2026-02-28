@@ -45,8 +45,8 @@ export default function AccountabilityHeatmap() {
                                 animate={{ width: `${owner.reliability * 100}%` }}
                                 transition={{ duration: 1, delay: i * 0.1 }}
                                 className={`h-full rounded-full ${owner.reliability > 0.9 ? "bg-gradient-to-r from-emerald-500 to-teal-400 shadow-[0_0_15px_rgba(16,185,129,0.3)]" :
-                                        owner.reliability > 0.8 ? "bg-gradient-to-r from-indigo-500 to-purple-500 shadow-[0_0_15px_rgba(99,102,241,0.3)]" :
-                                            "bg-gradient-to-r from-amber-500 to-orange-400 shadow-[0_0_15px_rgba(245,158,11,0.3)]"
+                                    owner.reliability > 0.8 ? "bg-gradient-to-r from-indigo-500 to-purple-500 shadow-[0_0_15px_rgba(99,102,241,0.3)]" :
+                                        "bg-gradient-to-r from-amber-500 to-orange-400 shadow-[0_0_15px_rgba(245,158,11,0.3)]"
                                     }`}
                             />
                         </div>
@@ -64,7 +64,7 @@ export default function AccountabilityHeatmap() {
                 <div className="flex items-center gap-2 px-4 py-3 rounded-xl bg-amber-500/5 border border-amber-500/10">
                     <div className="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></div>
                     <p className="text-xs text-amber-200">
-                        <strong>System Insight:</strong> Jay Singh exhibits "Ownership Decay" in cross-team dependencies.
+                        <strong>System Insight:</strong> Jay Singh exhibits &quot;Ownership Decay&quot; in cross-team dependencies.
                         <span className="underline ml-1 cursor-pointer">Simulate intervention?</span>
                     </p>
                 </div>

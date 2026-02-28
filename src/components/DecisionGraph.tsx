@@ -86,7 +86,7 @@ export default function DecisionGraph({ onNodeClick }: { onNodeClick?: (node: an
                         ) : (
                             <div className="flex items-center gap-1 mt-1">
                                 <div className="w-full h-1 bg-slate-800 rounded-full overflow-hidden w-8">
-                                    <div className="h-full bg-purple-500" style={{ width: `${node.confidence * 100}%` }}></div>
+                                    <div className="h-full bg-purple-500" style={{ width: `${(node.confidence || 0) * 100}%` }}></div>
                                 </div>
                                 <span className="text-[8px] text-slate-500">{(node.confidence! * 100).toFixed(0)}%</span>
                             </div>
